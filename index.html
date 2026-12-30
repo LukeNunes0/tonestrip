@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ToneStrip — Pro Equalizer &amp; Console Channel Strip for Android</title>
+  <style>
+    :root {
+      --bg: #0E1013;
+      --surface: #15181D;
+      --surface-top: #1A1E24;
+      --border: #282E38;
+      --primary: #D99B26;
+      --text: #E6E9EE;
+      --muted: #838C99;
+      --positive: #34B37E;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      background: var(--surface);
+      padding: 18px 24px;
+    }
+    .nav {
+      max-width: 900px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 700;
+      letter-spacing: 1.6px;
+      font-size: 14px;
+    }
+    .brand img {
+      width: 34px;
+      height: 34px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+    }
+    .brand span { color: var(--primary); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 13px;
+    }
+    .nav a:hover { color: var(--text); }
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 48px 24px;
+    }
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 36px;
+      margin-bottom: 28px;
+    }
+    .kicker {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px;
+      letter-spacing: 1.2px;
+      color: var(--primary);
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 12px 0;
+      font-size: 32px;
+      line-height: 1.2;
+      letter-spacing: -0.3px;
+    }
+    .lead {
+      color: var(--muted);
+      font-size: 16px;
+      max-width: 660px;
+      margin: 0 0 24px 0;
+    }
+    .specs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .pill {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px;
+      padding: 6px 10px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      color: var(--text);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 16px;
+      margin-bottom: 32px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+    .card-head {
+      background: var(--surface-top);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 16px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.9px;
+      text-transform: uppercase;
+      color: var(--primary);
+    }
+    .card-body {
+      padding: 16px;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px;
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    footer a { color: var(--primary); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <div class="brand">
+        <img src="tonestrip_icon_512x512.png" alt="ToneStrip Logo" />
+        TONESTRIP <span>// PRO</span>
+      </div>
+      <a href="privacy-policy.html">Política de Privacidade</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="kicker">32-Bit Float Android Audio Engine</div>
+      <h1>Channel Strip de Estúdio para Todos os Apps do Android.</h1>
+      <p class="lead">
+        Controle cirúrgico para fones Bluetooth, IEMs, USB DACs e falantes internos.
+        Interface sóbria de console, processamento em ponto flutuante e zero coleta de dados.
+      </p>
+      <div class="specs">
+        <span class="pill">32-BAND PARAMETRIC EQ</span>
+        <span class="pill">10 / 15 / 31-BAND GRAPHIC</span>
+        <span class="pill">BUS COMPRESSOR</span>
+        <span class="pill">WLM ITU-R BS.1770 LUFS</span>
+        <span class="pill">AUTOEQ (.TXT)</span>
+        <span class="pill">ANTI-DOUBLE-FX</span>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <div class="card-head">01 · Channel Strip &amp; EQ</div>
+        <div class="card-body">
+          Input (Preamp), Low/High Shelf, Pan L/R, HPF selecionável (30 / 80 / 110 Hz), EQ Paramétrico de até 32 bandas com gráfico interativo e faders de precisão de 0,1 dB.
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-head">02 · Bus Comp &amp; WLM LUFS</div>
+        <div class="card-body">
+          Compressor broadband sem rotação de fase de crossover (4 caracteres musicais) + nivelador automático WLM K-Weighted com teto True-Peak Limiter.
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-head">03 · Privacidade &amp; Perfis</div>
+        <div class="card-body">
+          Troca automática por fone Bluetooth/USB, importação AutoEQ (.txt), comparador A/B e processamento 100% local — nenhum áudio é gravado ou enviado.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    ToneStrip Audio (<code>com.tonestrip.audio</code>) ·
+    <a href="privacy-policy.html">Política de Privacidade</a>
+  </footer>
+</body>
+</html>
